@@ -195,3 +195,8 @@ section.block h2{font-size:1.35rem}
 .fate a.ship{text-decoration:none;color:#fff;cursor:pointer;position:relative}
 .fate a.ship::after{content:"›";position:absolute;right:12px;opacity:.6}
 .fate a.ship:hover{filter:brightness(1.35)}
+/* フッターの右端のちんあなごマーク（2026-11-29） */
+footer.site .foot{display:flex;align-items:flex-end;gap:16px}
+footer.site .ft{flex:1;min-width:0}
+footer.site .mark{flex:none;width:80px;height:80px;display:block;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
+@media(max-width:640px){footer.site .mark{width:64px;height:64px}}
