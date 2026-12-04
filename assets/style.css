@@ -200,3 +200,5 @@ footer.site .foot{display:flex;align-items:flex-end;gap:16px}
 footer.site .ft{flex:1;min-width:0}
 footer.site .mark{flex:none;width:80px;height:80px;display:block;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
 @media(max-width:640px){footer.site .mark{width:64px;height:64px}}
+/* 12/5 top credit */
+@media(max-width:640px){.tophero .credit{position:static;display:block;margin:0;padding:0 18px 14px;text-align:left;max-width:none}}
