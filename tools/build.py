@@ -237,7 +237,7 @@ def top_hero(body):
     stats = [("54隻", "現役の護衛艦", "/kan/"), ("4", "地方総監部と大湊", "/minato/"), (str(len(glob.glob(os.path.join(ROOT, "tools", "content", "kaisen__*.html"))) - 1), "海戦の解説", "/kaisen/"), ("12隻", "旧海軍の戦艦", "/senkan/")]
     st = "".join(f'<a class="stat" href="{u}"><b>{v}</b><small>{t}</small></a>' for v, t, u in stats)
     return (f'<section class="tophero"{bg}><div class="inner"><p class="kicker">海上自衛隊の護衛艦と、日本の海の歴史</p>'
-            f'<h1>護衛艦の一般公開と<br>海の歴史ガイド</h1><p class="lead">全国の艦艇公開の予定、現役の護衛艦の1隻ずつのガイド、日本海海戦から坊ノ岬沖まで。公的な資料だけで作るガイドです。</p>'
+            f'<h1>護衛艦の一般公開と<br>海の歴史ガイド</h1><figure class="cn3d-hero" style="margin:12px 0 16px"><img src="/assets/cn3d-hero-20261205-1280.webp" srcset="/assets/cn3d-hero-20261205-640.webp 640w, /assets/cn3d-hero-20261205-1280.webp 1280w" sizes="(max-width:760px) 100vw, 760px" width="1280" height="720" alt="港の岸壁に停泊する灰色の護衛艦の前に並ぶ3Dのちんあなご2匹（AIで生成したイメージ）" fetchpriority="high" style="display:block;width:100%;height:auto;border-radius:14px"><figcaption style="font-size:12px;opacity:.75;margin-top:4px">イメージ（AIで生成）</figcaption></figure><p class="lead">全国の艦艇公開の予定、現役の護衛艦の1隻ずつのガイド、日本海海戦から坊ノ岬沖まで。公的な資料だけで作るガイドです。</p>'
             f'<div class="stats">{st}</div><div class="cta"><a class="btn" href="/koukai/">一般公開カレンダー</a><a class="btn ghost" href="/kan/">護衛艦一覧</a></div></div>{credit}</section>\n')
 
 def ul_to_cards(main):
