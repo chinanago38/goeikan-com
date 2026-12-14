@@ -7,6 +7,8 @@ import glob, html, os, re, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://xn--ef1ay5jhyc.com"
 CSS_VER = "20261129a"
+# GA4（このサイトの登録・2026-12-14 台帳237）
+GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-1DVBFKPTV2"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1DVBFKPTV2');</script>"""
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
 NAV = [("一般公開", "/koukai/"), ("護衛艦", "/kan/"), ("海戦", "/kaisen/"), ("戦艦", "/senkan/"), ("空母", "/kubo/"), ("潜水艦", "/sensuikan/"), ("人物", "/jinbutsu/")]
 SECTION_NAME = {"kaisen": ("海戦", "/kaisen/"), "senkan": ("戦艦", "/senkan/"), "kubo": ("空母", "/kubo/"), "sensuikan": ("潜水艦", "/sensuikan/"), "jinbutsu": ("人物", "/jinbutsu/"),
@@ -305,6 +307,7 @@ def render(url, title, desc, body):
 <meta property="og:url" content="{DOMAIN}{url}">
 <link rel="stylesheet" href="/assets/style.css?v={CSS_VER}">
 {AD}
+{GA}
 </head>
 <body>
 <header class="site"><div class="wrap">
