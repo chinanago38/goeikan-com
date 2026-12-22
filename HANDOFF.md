@@ -1,4 +1,5 @@
 # HANDOFF
+- 2026-12-23 全ページに見えるパンくず（帯のすぐ下）と構造化データ（BreadcrumbList・WebPage、トップは WebSite・Organization）を入れた。印は class="pkz"・id="pkz-css"・id="pkz-ld"＝作り直しで消さない（build.js の最後で写す・push-files も写す）。道具と使い方：PC の D:/claudecode-work/pankuzu-1222/progress.md。次：なし。
 - 2026-12-14 GA4（G-1DVBFKPTV2）を全部の面に入れ、プライバシーの文を GA4 を使う形に直して公開した（tools/build.py も直した・IndexNow は送っていない・台帳237）。次：数字が届くかを GA4 で確かめる。
 - 2026-12-14 ファビコンをちんあなご（2匹）に統一（台帳238・favicon.ico と apple-touch-icon.png を追加）。次：Google の読み直し待ち。
 - 2026-12-05 09:43 トップ組み直しの席：3Dちんあなごの絵が無かったので Higgsfield で1枚作り（運営者 12/5 許可不要・基準の絵を参照・low/1k）、h1 の直後に置いた（assets/cn3d-hero-20261205-1280/640.webp・tools/build.py のトップの hero に入れて作り直した（sitemap は戻した））。もとの写真はそのまま。
